@@ -7,7 +7,15 @@
 [![Flask](https://img.shields.io/badge/Flask-backend-black?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11-yellow?logo=python&logoColor=white)](https://www.python.org/)
 
-**[Features](#-features) · [Quick start](#-quick-start) · [Using the studio](#-using-the-studio) · [How it works](#-how-it-works) · [Accuracy](#-accuracy) · [Deploying](#-deploying)**
+**[Demo](#-demo) · [Features](#-features) · [Quick start](#-quick-start) · [Using the studio](#-using-the-studio) · [How it works](#-how-it-works) · [Accuracy](#-accuracy) · [Deploying](#-deploying)**
+
+---
+
+## 🎬 Demo
+
+[![Watch the 2½-minute demo](demo/demo-thumbnail.jpg)](demo/guitar-tab-ai-demo.mp4)
+
+*Click to watch: upload, live transcription, tab check, practice tools, tutorial mode and tabs-on-screen mode.*
 
 ---
 

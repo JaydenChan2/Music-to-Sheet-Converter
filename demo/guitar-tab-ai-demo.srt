@@ -1,0 +1,96 @@
+1
+00:00:00,864 --> 00:00:02,406
+This is Guitar Tab AI.
+
+2
+00:00:02,706 --> 00:00:08,799
+It listens to guitar music and writes out the tab you would actually play: strings, frets, and rhythm.
+
+3
+00:00:10,048 --> 00:00:14,363
+Guitarists learn songs from tabs, but most recordings don't come with one.
+
+4
+00:00:14,663 --> 00:00:19,298
+So you drop in a recording, or paste a link, and the app transcribes it for you.
+
+5
+00:00:22,582 --> 00:00:29,371
+In the studio, you first say what kind of video it is: a song, a lesson, or a video with the tab on screen.
+
+6
+00:00:29,671 --> 00:00:31,292
+Here's a short jazz recording.
+
+7
+00:00:31,592 --> 00:00:40,219
+The pipeline decodes the audio, isolates the guitar from the rest of the mix, detects every note with a neural pitch model, then works out how to finger it.
+
+8
+00:00:41,469 --> 00:00:46,868
+The result is a real tab, laid out in bars on a beat grid, with a playhead that follows the music.
+
+9
+00:00:47,168 --> 00:00:51,740
+Each note's string and fret comes from a search for the fingering a person would actually play.
+
+10
+00:00:57,621 --> 00:00:59,349
+Then a tab check listens back.
+
+11
+00:00:59,649 --> 00:01:07,645
+A model trained on the GuitarSet dataset scores every note against the recording, hides notes it can't hear, and flags bars worth a second look.
+
+12
+00:01:07,945 --> 00:01:12,903
+The scores are calibrated: when it says ninety percent, about ninety percent are right.
+
+13
+00:01:14,154 --> 00:01:21,375
+To practice, you can hear the tab on a guitar synth, slow it down, loop a single bar, and export it as text or MIDI.
+
+14
+00:01:22,626 --> 00:01:25,642
+In tutorial mode, it also listens to the teacher.
+
+15
+00:01:25,942 --> 00:01:34,080
+Captions, or local speech recognition, pick up the tuning, capo, and chords they mention, and notes played over talking are left out.
+
+16
+00:01:35,330 --> 00:01:39,110
+And when a video shows the tab on screen, computer vision reads it.
+
+17
+00:01:39,410 --> 00:01:45,026
+It finds the staff, the bar lines, and each fret number, then matches them to the notes it hears.
+
+18
+00:01:45,326 --> 00:01:51,056
+On test clips, that raises exact string and fret accuracy from sixty-eight to ninety-four percent.
+
+19
+00:01:52,305 --> 00:01:57,073
+Everything runs locally on free, open-source models, with no paid APIs.
+
+20
+00:01:57,373 --> 00:02:01,782
+It's a React front end and a Python back end, and yes, there's a dark mode.
+
+21
+00:02:04,458 --> 00:02:06,173
+And it's measured, not guessed.
+
+22
+00:02:06,473 --> 00:02:15,779
+On the GuitarSet benchmark it gets about seventy-three percent note F1 with the tab check, and a three-minute song transcribes in about six seconds on an M4 Pro Mac.
+
+23
+00:02:17,279 --> 00:02:18,706
+That's Guitar Tab AI.
+
+24
+00:02:19,006 --> 00:02:22,512
+Try the examples in the studio, or read the code on GitHub.
+
