@@ -1,0 +1,21 @@
+This is Guitar Tab AI. It listens to guitar music and writes out the tab you would actually play: strings, frets, and rhythm.
+
+Guitarists learn songs from tabs, but most recordings don't come with one. So you drop in a recording, or paste a link, and the app transcribes it for you.
+
+In the studio, you first say what kind of video it is: a song, a lesson, or a video with the tab on screen. Here's a short jazz recording. The pipeline decodes the audio, isolates the guitar from the rest of the mix, detects every note with a neural pitch model, then works out how to finger it.
+
+The result is a real tab, laid out in bars on a beat grid, with a playhead that follows the music. Each note's string and fret comes from a search for the fingering a person would actually play.
+
+Then a tab check listens back. A model trained on the GuitarSet dataset scores every note against the recording, hides notes it can't hear, and flags bars worth a second look. The scores are calibrated: when it says ninety percent, about ninety percent are right.
+
+To practice, you can hear the tab on a guitar synth, slow it down, loop a single bar, and export it as text or MIDI.
+
+In tutorial mode, it also listens to the teacher. Captions, or local speech recognition, pick up the tuning, capo, and chords they mention, and notes played over talking are left out.
+
+And when a video shows the tab on screen, computer vision reads it. It finds the staff, the bar lines, and each fret number, then matches them to the notes it hears. On test clips, that raises exact string and fret accuracy from sixty-eight to ninety-four percent.
+
+Everything runs locally on free, open-source models, with no paid APIs. It's a React front end and a Python back end, and yes, there's a dark mode.
+
+And it's measured, not guessed. On the GuitarSet benchmark it gets about seventy-three percent note F1 with the tab check, and a three-minute song transcribes in about six seconds on an M4 Pro Mac.
+
+That's Guitar Tab AI. Try the examples in the studio, or read the code on GitHub.
