@@ -13,9 +13,9 @@
 
 ## 🎬 Demo
 
-[![Watch the 2½-minute demo](demo/demo-thumbnail.jpg)](demo/guitar-tab-ai-demo.mp4)
+[![Watch the 2½-minute demo](demo/demo-thumbnail.jpg)](https://www.youtube.com/watch?v=1I3zwgC53Cg)
 
-*Click to watch: upload, live transcription, tab check, practice tools, tutorial mode and tabs-on-screen mode.*
+*Click to watch on YouTube: upload, live transcription, tab check, practice tools, tutorial mode and tabs-on-screen mode.*
 
 ---
 
